@@ -1,0 +1,2 @@
+sphinx
+vam-collections-client @ https://test-files.pythonhosted.org/packages/66/9c/37e1e3438cc9952e70d2ca6cdf23967b2e25fddad33efe947a13f575ce38/vam_collections_client-0.1.0-py3-none-any.whl#sha256=35d52278ca50c9d7911eac841ab2fcf1e4e4d85f9ca21a20f893987b2050537f
